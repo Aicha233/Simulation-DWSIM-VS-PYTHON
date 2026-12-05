@@ -1,0 +1,8 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+thermo>=0.2.27
+numpy
+scipy
+pandas
+matplotlib
+streamlit>=1.30   # optionnel : seulement pour l'ancienne version app.py
