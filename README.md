@@ -219,7 +219,7 @@ Deux modes de calcul pour les échangeurs :
 
 ## 7. Fichier Excel de comparaison
 
-📊 Fichier : [`data/Resultats_DWSIM_vs_Python.xlsx`](data/Resultats_DWSIM_vs_Python.xlsx)
+📊 Fichier : [`data/Resultats_DWSIM_vs_Python.xlsx`](data/comparaison_dwsim_python.xlsx)
 
 Il rassemble, pour chaque grandeur (T, P, fraction de vapeur, débits, travaux E1 et E4), la valeur DWSIM, la valeur Python, l'écart absolu et l'écart relatif.
 
