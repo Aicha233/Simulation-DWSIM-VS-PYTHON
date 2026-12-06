@@ -81,7 +81,6 @@ L'ammoniac circule dans une **boucle fermée** :
 ![Flowsheet DWSIM](docs/flowsheet.png)
 
 ### Ouvrir le projet
-
 1. Installez [DWSIM](https://dwsim.org) (gratuit, open source).
 2. Téléchargez le fichier `.dwxmz` (bouton **Download raw file** sur GitHub).
 3. Dans DWSIM : **File → Open** et sélectionnez le fichier.
