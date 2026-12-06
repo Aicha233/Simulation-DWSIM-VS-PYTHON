@@ -76,7 +76,7 @@ L'ammoniac circule dans une **boucle fermée** :
 
 ## 3. Projet DWSIM
 
-📁 Fichier : [`Projet-DWSIM-Python.dwxmz`](data/Projet-DWSIM-Python.dwxmz)
+📁 Fichier : [`Projet-DWSIM-Python.dwxmz`](dwsim/Projet-DWSIM-Python.dwxmz)
 
 ![Flowsheet DWSIM](Docs/flowsheet.png)
 
