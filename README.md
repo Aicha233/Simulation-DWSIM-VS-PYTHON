@@ -78,7 +78,7 @@ L'ammoniac circule dans une **boucle fermée** :
 
 📁 Fichier : [`dwsim/OTEC_Rankine_NH3.dwxmz`](dwsim/OTEC_Rankine_NH3.dwxmz)
 
-![Flowsheet DWSIM](docs/flowsheet.png)
+![Flowsheet DWSIM](Docs/flowsheet.png)
 
 ### Ouvrir le projet
 1. Installez [DWSIM](https://dwsim.org) (gratuit, open source).
